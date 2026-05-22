@@ -1,0 +1,34 @@
+{
+  "name": "pi-usage-dashboard",
+  "version": "1.0.0",
+  "description": "Feature-rich usage dashboard footer for Pi coding agent — live tokens, cost, context window, budget tracking, thinking level, response latency, and more",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-footer",
+    "usage",
+    "budget",
+    "tokens",
+    "cost",
+    "context-window",
+    "portkey"
+  ],
+  "author": {
+    "name": "Jay Rathod",
+    "url": "https://github.com/Jaraxxx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jaraxxx/pi-usage-dashboard"
+  },
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
