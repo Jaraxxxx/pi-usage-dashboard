@@ -1,6 +1,6 @@
 {
   "name": "pi-usage-dashboard",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Feature-rich usage dashboard footer for Pi coding agent — live tokens, cost, context window, budget tracking, thinking level, response latency, and more",
   "keywords": [
     "pi-package",
